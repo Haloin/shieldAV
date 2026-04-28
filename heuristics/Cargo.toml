@@ -1,0 +1,18 @@
+[package]
+name        = "heuristics"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+engine      = { path = "../engine" }
+anyhow      = { workspace = true }
+tracing     = { workspace = true }
+serde       = { workspace = true }
+goblin      = { workspace = true }
+regex       = { workspace = true }
+ort         = "2.0.0-rc.12"
+
+[dev-dependencies]
+tempfile = { workspace = true }

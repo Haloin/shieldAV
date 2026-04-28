@@ -1,0 +1,14 @@
+[package]
+name    = "integration"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dev-dependencies]
+engine      = { path = "../engine" }
+signatures  = { path = "../signatures" }
+heuristics  = { path = "../heuristics" }
+quarantine  = { path = "../quarantine" }
+scanner     = { path = "../scanner" }
+anyhow      = "1"
+tempfile    = "3"

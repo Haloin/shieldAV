@@ -1,0 +1,23 @@
+[package]
+name        = "scanner"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+engine      = { path = "../engine" }
+signatures  = { path = "../signatures" }
+heuristics  = { path = "../heuristics" }
+anyhow      = { workspace = true }
+thiserror   = { workspace = true }
+tracing     = { workspace = true }
+serde       = { workspace = true }
+tokio       = { workspace = true }
+rayon       = { workspace = true }
+walkdir     = { workspace = true }
+crossbeam-channel = { workspace = true }
+chrono      = { workspace = true }
+uuid        = { workspace = true }
+rusqlite    = { workspace = true }
+parking_lot = { workspace = true }

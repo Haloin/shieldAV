@@ -1,0 +1,29 @@
+#include <windows.h>
+
+IDI_ICON1 ICON "icon.ico"
+
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS 0x40004
+FILETYPE 0x1
+{
+  BLOCK "StringFileInfo"
+  {
+    BLOCK "040904E4"
+    {
+      VALUE "CompanyName", "ShieldAV"
+      VALUE "FileDescription", "ShieldAV Antivirus"
+      VALUE "FileVersion", "1.0.0.0"
+      VALUE "InternalName", "ShieldAV"
+      VALUE "LegalCopyright", "Copyright 2024"
+      VALUE "OriginalFilename", "ShieldAV.exe"
+      VALUE "ProductName", "ShieldAV"
+      VALUE "ProductVersion", "1.0.0.0"
+    }
+  }
+  BLOCK "VarFileInfo"
+  {
+    VALUE "Translation", 0x409, 1252
+  }
+}

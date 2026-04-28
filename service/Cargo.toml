@@ -1,0 +1,42 @@
+[package]
+name        = "service"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "shieldav-service"
+path = "src/main.rs"
+
+[dependencies]
+engine      = { path = "../engine" }
+signatures  = { path = "../signatures" }
+heuristics  = { path = "../heuristics" }
+scanner     = { path = "../scanner" }
+quarantine  = { path = "../quarantine" }
+ipc         = { path = "../ipc" }
+anyhow      = { workspace = true }
+tracing     = { workspace = true }
+tracing-subscriber = { workspace = true }
+serde       = { workspace = true }
+serde_json  = { workspace = true }
+tokio       = { workspace = true }
+notify      = { workspace = true }
+parking_lot = { workspace = true }
+chrono      = { workspace = true }
+
+[target.'cfg(windows)'.dependencies]
+windows-service = "0.6"
+windows-sys = { version = "0.52", features = [
+    "Win32_Foundation",
+    "Win32_System_Pipes",
+    "Win32_Security",
+    "Win32_System_Threading",
+] }
+windows = { version = "0.52", features = [
+    "Win32_Foundation",
+    "Win32_Storage_FileSystem",
+    "Win32_Security",
+    "Win32_System_IO",
+] }

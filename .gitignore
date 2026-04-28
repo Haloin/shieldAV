@@ -1,0 +1,17 @@
+target/
+*.db
+*.db-shm
+*.db-wal
+*.qv
+vault.key
+*.log
+ui/build/
+*.user
+.vs/
+build/
+dist/
+*.exe
+!installer/*.exe
+definitions/hashes/*.csv
+definitions/version.txt
+config.toml

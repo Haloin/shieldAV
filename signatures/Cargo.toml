@@ -1,0 +1,29 @@
+[package]
+name        = "signatures"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+engine      = { path = "../engine" }
+anyhow      = { workspace = true }
+thiserror   = { workspace = true }
+tracing     = { workspace = true }
+serde       = { workspace = true }
+serde_json  = { workspace = true }
+rusqlite    = { workspace = true }
+sha2        = { workspace = true }
+hex         = { workspace = true }
+chrono      = { workspace = true }
+rayon       = { workspace = true }
+ed25519-dalek = { workspace = true }
+rand        = { workspace = true }
+regex       = { workspace = true }
+yara        = { workspace = true }
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.52", features = ["Win32_Security_WinTrust", "Win32_Security_Cryptography", "Win32_Foundation", "Win32_System_LibraryLoader"] }
+
+[dev-dependencies]
+tempfile = { workspace = true }
