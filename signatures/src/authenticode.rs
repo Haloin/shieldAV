@@ -3,7 +3,6 @@ use std::ffi::OsStr;
 use std::os::windows::ffi::OsStrExt;
 use std::path::Path;
 use tracing::{debug, error, trace, warn};
-
 #[cfg(windows)]
 use windows::{
     core::{GUID, PCWSTR},
